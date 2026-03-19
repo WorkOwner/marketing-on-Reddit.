@@ -1,5 +1,8 @@
 # marketing-on-Reddit.
-Curated a list of subreddits where founders actually share their startup. Here's a quick list:
+Curated a list of subreddits where founders actually share their startup. 
+## [Click here to learning more about marketing on UniteNote](https://www.unitenote.com/search/?q=%23marketing)
+
+Here's a quick list:
 
 [https://www.reddit.com/r/RoastMyStartup](https://www.reddit.com/r/RoastMyStartup)
 
